@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HopeBridge NGO</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+        }
+
+        nav {
+            background: #6a1b9a;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        nav h2 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a.active {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section h1, section h2 {
+            margin-bottom: 20px;
+        }
+
+        /* Testimonials */
+        .testimonial-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .testimonial {
+            background: #f3e5f5;
+            padding: 20px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            font-style: italic;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-width: 200px;
+            max-width: 300px;
+            height: auto; /* adjust height according to text */
+        }
+
+        .footer {
+            background: #6a1b9a;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>HopeBridge NGO</h2>
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="causes.html">Causes</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section style="background: linear-gradient(to right, #6a1b9a, #ab47bc); color:white; border-radius:15px; margin:20px;">
+    <h1>Together We Can Make Change ❤️</h1>
+    <p>Support education, health, and poverty relief programs for communities in need.</p>
+</section>
+
+<!-- Testimonials Section -->
+<section>
+    <h2>Testimonials</h2>
+    <div class="testimonial-container">
+        <div class="testimonial card">"This NGO changed my life!"</div>
+        <div class="testimonial card" style="display:none;">"Great work for children's education."</div>
+        <div class="testimonial card" style="display:none;">"I am proud to be a volunteer."</div>
+    </div>
+</section>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 HopeBridge NGO | Together We Can Make Change
+</div>
+
+<!-- Script for Carousel -->
+<script>
+let index = 0;
+function nextTestimonial() {
+    let testimonials = document.getElementsByClassName("testimonial");
+    for (let i = 0; i < testimonials.length; i++) {
+        testimonials[i].style.display = "none";
+    }
+    index++;
+    if (index > testimonials.length) index = 1;
+    testimonials[index - 1].style.display = "flex";
+}
+
+// Start carousel
+setInterval(nextTestimonial, 3000);
+</script>
+
+</body>
+</html>
